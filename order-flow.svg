@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">From assignment to booth sign-in</title>
+  <desc id="desc">The team assigns an event order. The operator receives a mobile alert. At booth sign-in the operator can access the assigned order.</desc>
+  <rect width="1000" height="240" rx="16" fill="#102d40"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g font-size="14" letter-spacing="2" font-weight="bold" fill="#8bddce">
+      <text x="168" y="37">01 / ERP</text>
+      <text x="500" y="37">02 / MOBILE</text>
+      <text x="832" y="37">03 / WINDOWS</text>
+    </g>
+    <g fill="none" stroke="#bdeee5" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <rect x="134" y="65" width="68" height="76" rx="7"/>
+      <rect x="153" y="58" width="30" height="13" rx="4" fill="#102d40"/>
+      <path d="M148 89h35M148 102h23M148 115h11"/>
+      <circle cx="195" cy="128" r="18" fill="#80e0ca" stroke="none"/>
+      <path d="m187 128 6 6 10-12" stroke="#102d40"/>
+      <rect x="469" y="57" width="51" height="88" rx="8"/>
+      <path d="M489 65h11M489 137h11"/>
+      <rect x="481" y="83" width="56" height="36" rx="5" fill="#80e0ca" stroke="none"/>
+      <path d="M491 95h34M491 106h22" stroke="#102d40"/>
+      <rect x="786" y="64" width="92" height="62" rx="6"/>
+      <path d="M832 126v14M811 140h42M787 113h90"/>
+      <path d="m817 89 10 10 20-21" stroke="#80e0ca" stroke-width="5"/>
+      <path d="M241 101h172m-10-8 10 8-10 8M585 101h162m-10-8 10 8-10 8" stroke="#6eacb3" stroke-width="2.5"/>
+    </g>
+    <g font-size="23" font-weight="bold" fill="#fff">
+      <text x="168" y="182">Assign the order</text>
+      <text x="500" y="182">Notify the operator</text>
+      <text x="832" y="182">Sign in at the booth</text>
+    </g>
+    <g font-size="17" fill="#d0e4ec">
+      <text x="168" y="210">The team assigns an event.</text>
+      <text x="500" y="210">The operator gets an alert.</text>
+      <text x="832" y="210">The assigned order is available.</text>
+    </g>
+  </g>
+</svg>
